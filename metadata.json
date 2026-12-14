@@ -1,0 +1,6 @@
+{
+  "name": "IMMO Luxe — Tableau de bord Immobilier",
+  "description": "Plateforme SaaS de pilotage immobilier pour IMMO Luxe : villas, appartements, studios et terrains d'exception au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
